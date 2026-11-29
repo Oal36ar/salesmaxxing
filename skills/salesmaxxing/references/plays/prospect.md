@@ -67,7 +67,7 @@ Pipeline today is closed deals months from now, so a gap in prospecting shows up
 - Don't text strangers, scrape or guess email addresses, or keep calling someone who asked you to stop.
 - Don't use a pretext ("your colleague asked me to call") or an invented fact in an opener.
 - Don't send a generic message to a list and call it personalised.
-- Don't quote prospecting statistics without a source (see `research/claims-we-dont-use.md`).
+- Don't quote prospecting statistics without a source (see the list in [../evidence.md](../evidence.md)).
 
 ## What good looks like
 A short list of named buyers ranked by likely pain, a problem-first opener you'd be happy for them to forward, and a weekly rhythm you actually keep.

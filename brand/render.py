@@ -11,7 +11,8 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = [("brand/banner.html", "assets/banner.png", 1280, 420, 2),
-         ("brand/social.html", "assets/social-preview.png", 1280, 640, 1)]
+         ("brand/social.html", "assets/social-preview.png", 1280, 640, 1),
+         ("brand/icon.html", "assets/icon.png", 1024, 1024, 1)]
 MARKS = []
 
 

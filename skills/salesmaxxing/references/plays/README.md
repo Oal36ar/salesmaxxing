@@ -19,9 +19,9 @@ One file per stage of a sale. Each file opens with a table that says which plays
 
 1. Pick the row for the user's sale type. Use one or two plays, not the whole file.
 2. Fill the play with their product, their buyer and their deal. Ask for a missing fact rather than inventing it.
-3. Give the evidence level in a few words when it helps the user trust or doubt the advice. Grades: A peer-reviewed, B large firm dataset, C practitioner method (see `SOURCES.md` at the repo root).
+3. Give the evidence level in a few words when it helps the user trust or doubt the advice. Grades: A peer-reviewed, B large firm dataset, C practitioner method (see [../evidence.md](../evidence.md)).
 4. End with the next move and, for a live deal, update the deal file.
 
 ## Grades in these files
 
-`Evidence:` lines name the grade and the source. Book cards are cited by their card id in square brackets and live in `research/books/`; research entries as `[E-###]` in `research/evidence-ledger.md`. Numbers we decided not to trust are listed in `research/claims-we-dont-use.md`; never quote them.
+`Evidence:` lines name the grade and the source. What each source id means, and the numbers never to quote, are in [../evidence.md](../evidence.md), which installs with the skill. The full book cards and ledger are in the repo's `research/` folder.

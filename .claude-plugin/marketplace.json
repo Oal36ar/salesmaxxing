@@ -1,11 +1,14 @@
 {
   "name": "salesmaxxing",
-  "owner": { "name": "Omar Al Attar" },
+  "owner": {
+    "name": "Omar Al Attar"
+  },
   "plugins": [
     {
       "name": "salesmaxxing",
       "source": "./",
       "description": "A sales coach for anyone who sells anything: tell it what you sell, get the right method, a plan and the next move, every claim graded by its evidence."
     }
-  ]
+  ],
+  "description": "salesmaxxing: an evidence-graded sales coach for your AI, by evrls."
 }
