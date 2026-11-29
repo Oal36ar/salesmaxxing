@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- README header, maxxing brand v2 (the press look). salesmaxxing sits on the Cobalt card; ytmaxxing sits on Stock.
+     Render with brand/render.py: 1280×420 at a device scale factor of 2 → assets/banner.png (2560×840).
+     The evrls. wordmark (Omar's, 29 Nov 2026) printed in Stock ASCII with its orange dot as the frame's one accent; plain wordmark in Stock; the line in the tall serif with the orange star as its full stop. -->
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Instrument+Serif&display=block" rel="stylesheet">
+<style>
+:root{--stock:#EEE9DD;--cobalt:#1E3BD9;--orange:#F0642A;--ink:#151515}
+*{box-sizing:border-box;margin:0}
+html,body{width:1280px;height:420px;overflow:hidden;background:var(--cobalt);color:var(--stock);font-family:'Familjen Grotesk',sans-serif}
+#mark{position:absolute;left:64px;top:168px;width:262px;height:87px}
+.dot{position:absolute;left:327.2px;top:231.4px;width:19.6px;height:19.6px;border-radius:50%;background:#FF6204}
+.wm{position:absolute;left:420px;top:78px;font-weight:700;font-size:96px;letter-spacing:-.035em;line-height:1}
+.tag{position:absolute;left:422px;top:200px;width:820px;font-family:'Instrument Serif',serif;font-size:76px;line-height:.86;word-spacing:.06em}
+.star{width:.5em;height:.5em;vertical-align:.04em;margin-left:.04em}
+</style></head><body>
+<canvas id="mark" width="524" height="173"></canvas><div class="dot"></div>
+<div class="wm">salesmaxxing</div>
+<div class="tag">Tell it what you sell.<br>It tells you the next move.</div>
+<script type="module">
+import { sampleImage, drawAscii } from "./vendor/ascii-magic-art/asciify.js";
+const STAR_UNUSED=(()=>{let d='';for(let k=0;k<8;k++){const a=k*Math.PI/4+(k%2?0.12:-0.05),r=k%2?40:48;d+=`M50 50 Q ${50+Math.cos(a+0.2)*r*0.5} ${50+Math.sin(a+0.2)*r*0.5} ${50+Math.cos(a)*r} ${50+Math.sin(a)*r} `;}return d;})();
+await document.fonts.load('700 40px "Familjen Grotesk"'); await document.fonts.load('40px "Instrument Serif"'); await document.fonts.ready;
+const img=new Image(); img.src='evrls-letters.png'; await img.decode();
+const src=document.createElement('canvas'); src.width=442; src.height=146; const s=src.getContext('2d');
+s.fillStyle='#fff'; s.fillRect(0,0,442,146); s.filter='blur(2px)'; s.drawImage(img,0,0);
+const g=document.getElementById('mark').getContext('2d'); g.fillStyle='#1E3BD9'; g.fillRect(0,0,524,173);
+drawAscii(g, sampleImage(src,{cols:54,rows:18}), {x:0,y:0,w:524,h:173,look:'dense',gap:.22,gamma:.85,contrast:.6,colour:'solid',ink:'#EEE9DD',paper:'#1E3BD9',invert:true,blockTint:.55,blend:'lighten'});
+window.READY=true;
+</script></body></html>

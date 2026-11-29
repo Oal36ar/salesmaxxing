@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- GitHub social preview, maxxing brand v2 (the press look). salesmaxxing sits on the Cobalt card.
+     Render with brand/render.py: 1280×640 → assets/social-preview.png. Upload in the repo's Settings → Social preview (Omar's yes first).
+     The evrls. wordmark (Omar's, 29 Nov 2026) printed in Stock ASCII with its orange dot as the frame's one accent; the serif wordmark with the orange star; the facts in heavy capitals. -->
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Instrument+Serif&display=block" rel="stylesheet">
+<style>
+:root{--stock:#EEE9DD;--cobalt:#1E3BD9;--orange:#F0642A;--ink:#151515}
+*{box-sizing:border-box;margin:0}
+html,body{width:1280px;height:640px;overflow:hidden;background:var(--cobalt);color:var(--stock);font-family:'Familjen Grotesk',sans-serif}
+#mark{position:absolute;left:70px;top:262px;width:360px;height:119px}
+.dot{position:absolute;left:431.6px;top:349.1px;width:26.9px;height:26.9px;border-radius:50%;background:#FF6204}
+.wm{position:absolute;left:540px;top:150px;font-family:'Instrument Serif',serif;font-size:138px;line-height:.86}
+.star{width:.42em;height:.42em;vertical-align:.02em;margin-left:.04em}
+.facts{position:absolute;left:546px;width:674px;top:330px;font-weight:700;font-size:50px;line-height:.92;text-transform:uppercase;letter-spacing:-.015em;word-spacing:.06em}
+</style></head><body>
+<canvas id="mark" width="720" height="238"></canvas><div class="dot"></div>
+<div class="wm">salesmaxxing</div>
+<div class="facts">The sales method that fits what you sell, every claim graded by its evidence.</div>
+<script type="module">
+import { sampleImage, drawAscii } from "./vendor/ascii-magic-art/asciify.js";
+const STAR_UNUSED=(()=>{let d='';for(let k=0;k<8;k++){const a=k*Math.PI/4+(k%2?0.12:-0.05),r=k%2?40:48;d+=`M50 50 Q ${50+Math.cos(a+0.2)*r*0.5} ${50+Math.sin(a+0.2)*r*0.5} ${50+Math.cos(a)*r} ${50+Math.sin(a)*r} `;}return d;})();
+await document.fonts.load('700 40px "Familjen Grotesk"'); await document.fonts.load('40px "Instrument Serif"'); await document.fonts.ready;
+const img=new Image(); img.src='evrls-letters.png'; await img.decode();
+const src=document.createElement('canvas'); src.width=442; src.height=146; const s=src.getContext('2d');
+s.fillStyle='#fff'; s.fillRect(0,0,442,146); s.filter='blur(2px)'; s.drawImage(img,0,0);
+const g=document.getElementById('mark').getContext('2d'); g.fillStyle='#1E3BD9'; g.fillRect(0,0,720,238);
+drawAscii(g, sampleImage(src,{cols:54,rows:18}), {x:0,y:0,w:720,h:238,look:'dense',gap:.22,gamma:.85,contrast:.6,colour:'solid',ink:'#EEE9DD',paper:'#1E3BD9',invert:true,blockTint:.55,blend:'lighten'});
+window.READY=true;
+</script></body></html>

@@ -1,0 +1,10 @@
+.DS_Store
+CLAUDE.local.md
+_launch/
+.salesmaxxing/
+*.pdf
+*.txt
+!requirements.txt
+__pycache__/
+brand/logo/explore/
+scripts/.forbidden-sources
