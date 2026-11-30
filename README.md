@@ -30,6 +30,14 @@ Every piece of advice says how strong its evidence is: peer-reviewed research, a
 
 ## Quick start
 
+### In Claude.ai (no code, about two minutes)
+
+1. Download [**salesmaxxing.zip**](https://github.com/Oal36ar/salesmaxxing/releases/latest/download/salesmaxxing.zip).
+2. In Claude, open **Settings → Capabilities**, make sure Skills is on, and upload the zip under Skills.
+3. Start a new chat and describe your sale.
+
+### For developers
+
 With the [skills CLI](https://github.com/vercel-labs/skills), in any agent that supports Agent Skills:
 
 ```sh
@@ -47,7 +55,17 @@ Then just talk about your sale:
 
 > I sell rooftop solar to homeowners. Our leads go cold before we can visit. How do we close more?
 
-There's no API key, no account and nothing to pay for. Your profile and deal notes are plain markdown files in a `.salesmaxxing/` folder in your project.
+There's no API key, no account and nothing to pay for. In Claude Code and other coding agents, your profile and deal notes are plain markdown files in a `.salesmaxxing/` folder in your project.
+
+### Try one of these first
+
+| If you sell… | Say |
+|---|---|
+| Property | *"A couple has seen 11 villas with me and can't choose between two. How do I help them decide?"* |
+| Software | *"Our demos go well, then the deal goes quiet for months. What am I missing?"* |
+| To procurement | *"We keep losing tenders on price. What can we do before the next one is published?"* |
+| Services, alone | *"I'm a solo consultant. Give me a prospecting plan for 5 hours a week."* |
+| Anything | *"Here's my follow-up email. Make it something a busy buyer would actually answer."* |
 
 ## How it works
 
@@ -125,6 +143,10 @@ In plain markdown files under `.salesmaxxing/` in your project. Nothing is sent 
 
 **Can I add a book or a play?**
 Yes. Read [SOURCES.md](SOURCES.md) first, then run `python3 scripts/lint.py`, which checks every citation, every quotation length and that no book text slipped in.
+
+## The maxxing series: tell me what to build next
+
+salesmaxxing is the second tool in the maxxing series, after [ytmaxxing](https://github.com/Oal36ar/ytmaxxing). I build the next one from what people ask for. Tell me the job you wish your AI did properly, or the sales situation where this coach fell short, in [Discussions](https://github.com/Oal36ar/salesmaxxing/discussions). Built at evrls., a lab for builders.
 
 ## License
 

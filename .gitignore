@@ -8,3 +8,4 @@ _launch/
 __pycache__/
 brand/logo/explore/
 scripts/.forbidden-sources
+dist/
