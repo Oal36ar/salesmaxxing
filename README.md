@@ -67,6 +67,8 @@ There's no API key, no account and nothing to pay for. In Claude Code and other 
 | Services, alone | *"I'm a solo consultant. Give me a prospecting plan for 5 hours a week."* |
 | Anything | *"Here's my follow-up email. Make it something a busy buyer would actually answer."* |
 
+If your AI answers on its own without the coach, start your message with **"Use salesmaxxing:"** (or `/salesmaxxing` in Claude Code). With a few skills installed it starts on its own. With hundreds, the agent may not see it in its skill list.
+
 ## How it works
 
 1. **Profile.** A short interview, one or two questions at a time: what you sell, who buys, how many people decide, how long it takes, where buyers come from. It never asks what you've already said.
